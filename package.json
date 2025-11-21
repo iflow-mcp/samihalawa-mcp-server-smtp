@@ -1,5 +1,5 @@
 {
-  "name": "mcp-smtp-server",
+  "name": "@iflow-mcp/mcp-smtp-server",
   "version": "1.0.0",
   "description": "SMTP Email MCP Server with template management",
   "main": "build/index.js",
